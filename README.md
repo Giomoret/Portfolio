@@ -1,5 +1,7 @@
 # Giovanni Alvarenga Moretto
 
+[Portfólio acadêmico em PDF — versão parcial, 1º ao 4º semestre](docs/portfolio-academico.pdf)
+
 ![Giovanni Moretto](https://giomoret.github.io/Portfolio/img/Giovanni_Moretto.png)
 
 ## Introdução
