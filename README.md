@@ -1,7 +1,5 @@
 # Giovanni Alvarenga Moretto
 
-[Portfólio acadêmico em PDF — versão parcial, 1º ao 4º semestre](docs/portfolio-academico.pdf)
-
 ![Giovanni Moretto](https://giomoret.github.io/Portfolio/img/Giovanni_Moretto.png)
 
 ## Introdução
@@ -28,6 +26,8 @@ Em paralelo à graduação, sou bolsista de iniciação científica no Instituto
 Busco aprofundar arquitetura de aplicações, testes de integração e recuperação de informações para aplicações com inteligência artificial.
 
 ## Meus Projetos
+
+[Portfólio acadêmico em PDF — versão parcial, 1º ao 4º semestre](docs/portfolio-academico.pdf)
 
 ### Primeiro semestre (2025-1) — Sistema de Gestão de Atestados Médicos
 
